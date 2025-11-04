@@ -1,0 +1,18 @@
+[03-Sep-2025 05:49:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home1/zeroidei/public_html/accufy/install/includes/database_class.php:9
+Stack trace:
+#0 /home1/zeroidei/public_html/accufy/install/includes/database_class.php(9): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), '')
+#1 /home1/zeroidei/public_html/accufy/install/database.php(31): Database->create_database(Array)
+#2 {main}
+  thrown in /home1/zeroidei/public_html/accufy/install/includes/database_class.php on line 9
+[03-Sep-2025 05:49:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home1/zeroidei/public_html/accufy/install/includes/database_class.php:9
+Stack trace:
+#0 /home1/zeroidei/public_html/accufy/install/includes/database_class.php(9): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), '')
+#1 /home1/zeroidei/public_html/accufy/install/database.php(31): Database->create_database(Array)
+#2 {main}
+  thrown in /home1/zeroidei/public_html/accufy/install/includes/database_class.php on line 9
+[03-Sep-2025 05:50:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'zeroidei_accufy'@'localhost' (using password: YES) in /home1/zeroidei/public_html/accufy/install/includes/database_class.php:9
+Stack trace:
+#0 /home1/zeroidei/public_html/accufy/install/includes/database_class.php(9): mysqli->__construct('localhost', 'zeroidei_accufy', Object(SensitiveParameterValue), '')
+#1 /home1/zeroidei/public_html/accufy/install/database.php(31): Database->create_database(Array)
+#2 {main}
+  thrown in /home1/zeroidei/public_html/accufy/install/includes/database_class.php on line 9
